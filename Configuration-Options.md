@@ -17,4 +17,5 @@ light_ingredients_to_bottle:
   torch:
     quantity: 1
   redstone_torch:
-    quantity: 2```
+    quantity: 2
+```
